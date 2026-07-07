@@ -1,49 +1,96 @@
-<!--
-**joao-pedro-hub/joao-pedro-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Olá! Eu sou João Pedro 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Estudante de Desenvolvimento de Software apaixonado por tecnologia e programação.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Olá, eu sou João Pedro! 👋
+---
 
-Estudante de programação, aprendendo Java, HTML, CSS e desenvolvimento de software.
+## 👨‍💻 Sobre mim
 
-## 📊 Estatísticas GitHub
+- 🎓 Estudante de programação
+- ☕ Focado em Back-end com Java
+- 🌱 Atualmente estudando Java, HTML, CSS e JavaScript
+- 💾 Aprendendo Banco de Dados para integrar aplicações completas
+- 🚀 Sempre buscando evoluir através de projetos práticos
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joao-pedro-hub&show_icons=true)
+---
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joao-pedro-hub&layout=compact)
+## 🛠️ Tecnologias
 
-## 🚀 Tecnologias que estou estudando
+<p>
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,python,git,github,vscode" />
+</p>
 
-- Java ☕
-- HTML 🌐
-- CSS 🎨
-- Python 🐍
-- Git e GitHub 🐙
+---
 
-## 📚 Projetos
+## 📚 Atualmente estudando
 
-Aqui você encontrará projetos desenvolvidos durante meus estudos e desafios de programação.
+- Java
+- Programação Orientada a Objetos
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
+- Banco de Dados (em breve)
 
-## 🛠 Tecnologias
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+## 🚀 Projetos em destaque
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### 🔐 Animated Login System
+Interface moderna de login desenvolvida com HTML, CSS e JavaScript.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+**Recursos:**
+- Modal utilizando `<dialog>`
+- Mostrar/ocultar senha
+- Navegação utilizando Enter
+- Animações em CSS
+- Validação de campos
+- Interface moderna
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+➡️ Futuramente será integrado a uma aplicação Java com banco de dados.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+---
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### ☕ Java Swing Form
+
+Aplicação desenvolvida em Java Swing para praticar interfaces gráficas e programação orientada a objetos.
+
+---
+
+### 🐍 Calculadora em Python
+
+Projeto desenvolvido para praticar:
+
+- Funções
+- Tratamento de erros
+- Menus
+- Estruturas de repetição
+- Organização de código
+
+---
+
+## 🎯 Objetivos
+
+Meu principal objetivo é me tornar um Desenvolvedor Back-end Java.
+
+Estou desenvolvendo projetos cada vez mais completos para aplicar os conceitos aprendidos e construir um portfólio sólido.
+
+---
+
+## 📈 GitHub
+
+> Atualmente os cards de estatísticas estão indisponíveis devido à interrupção do serviço utilizado anteriormente.
+
+---
+
+## 📫 Contato
+
+- GitHub: https://github.com/joao-pedro-hub
+
+---
+
+<p align="center">
+⭐ Obrigado por visitar meu perfil!
+</p>
