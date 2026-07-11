@@ -86,7 +86,7 @@ Estou desenvolvendo projetos cada vez mais completos para aplicar os conceitos a
 ---
 
 ## 📫 Contato
--Gmail: joaopedrocode9@gmail.com
+- Gmail: joaopedrocode9@gmail.com
 - GitHub: https://github.com/joao-pedro-hub
 
 ---
